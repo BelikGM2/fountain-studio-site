@@ -10,8 +10,8 @@ main{padding:clamp(28px,5vw,70px) var(--gut) 60px;display:grid;gap:clamp(44px,6v
 figure{margin:0;display:grid;gap:14px;min-width:0}video{display:block;width:100%;background:#000;border:1px solid var(--line)}.wide video{aspect-ratio:16/9}.tall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.tall video{aspect-ratio:9/16}.tall h3{font:800 clamp(24px,2.2vw,34px)/.95 Jet,sans-serif;text-transform:uppercase;margin:0}
 figcaption{display:grid;gap:8px}footer{border-top:1px solid var(--line);margin:0 var(--gut);padding:26px 0 44px;color:var(--soft);font-size:15px}
 @media(max-width:760px){.tall{grid-template-columns:minmax(0,340px);justify-content:center}header{padding-block:12px}}
-</style></head><body>
-<header><a class="btn back" href="../">← На главную</a><a class="logo" href="../">Fountain Studio</a><a class="btn" href="../#ask">Оставить заявку</a></header>
+header nav{display:flex;flex-wrap:wrap;gap:18px}header nav a{text-decoration:none;font-size:15px;color:var(--soft)}header nav a:hover,header nav a[aria-current=page]{color:var(--bone)}</style></head><body>
+<header><a class="logo" href="../">Fountain Studio</a><nav aria-label="Разделы"><a href="../">Главная</a><a href="./" aria-current="page">Примеры видео</a><a href="../guide/">Гайд</a></nav></header>
 <main><div class="head"><h1>Видео</h1><p>Шоу поставлены в Fountain Studio и сняты прямо в программе: так видно будущий показ до того, как включат насосы. Это изображение из программы, а не съёмка настоящего фонтана.</p></div>
 <figure class="wide"><video controls playsinline preload="none" poster="prud-mozart.jpg" src="prud-mozart.mp4" aria-label="Пруд в парке"></video><figcaption><h2>Пруд в парке</h2><p>Моцарт, Рондо</p></figcaption></figure>
 <figure class="wide"><video controls playsinline preload="none" poster="krug-vivaldi.jpg" src="krug-vivaldi.mp4" aria-label="Большой круглый фонтан"></video><figcaption><h2>Большой круглый фонтан</h2><p>Вивальди, «Лето»</p></figcaption></figure>
