@@ -4,14 +4,14 @@
 *{box-sizing:border-box}body{margin:0;background:var(--night);color:var(--bone);font:400 17px/1.55 Golos,'Segoe UI',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2{font-family:Jet,'Arial Narrow',sans-serif;font-weight:800;text-transform:uppercase;line-height:.9;margin:0;text-wrap:balance}h1{font-size:clamp(54px,8.4vw,130px)}h2{font-size:clamp(30px,3.4vw,52px)}
 p{margin:0;color:var(--soft);max-width:60ch;text-wrap:pretty}a{color:inherit}:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-header{display:flex;align-items:center;gap:16px;padding:18px var(--gut)}.logo{font:800 25px/1 Jet,sans-serif;text-transform:uppercase;text-decoration:none;margin-right:auto;white-space:nowrap}
+header{display:flex;align-items:center;flex-wrap:wrap;gap:12px 16px;padding:18px var(--gut)}.logo{font:800 25px/1 Jet,sans-serif;text-transform:uppercase;text-decoration:none;margin-right:auto;white-space:nowrap}.btn.back{font-weight:700}.btn.back:hover{background:var(--amber);border-color:var(--amber);color:var(--night)}
 .btn{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border:1px solid var(--bone);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}.btn:hover{background:var(--bone);color:var(--night)}
 main{padding:clamp(28px,5vw,70px) var(--gut) 60px;display:grid;gap:clamp(44px,6vw,90px)}.head{display:grid;gap:20px}
 figure{margin:0;display:grid;gap:14px;min-width:0}video{display:block;width:100%;background:#000;border:1px solid var(--line)}.wide video{aspect-ratio:16/9}.tall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.tall video{aspect-ratio:9/16}.tall h3{font:800 clamp(24px,2.2vw,34px)/.95 Jet,sans-serif;text-transform:uppercase;margin:0}
 figcaption{display:grid;gap:8px}footer{border-top:1px solid var(--line);margin:0 var(--gut);padding:26px 0 44px;color:var(--soft);font-size:15px}
 @media(max-width:760px){.tall{grid-template-columns:minmax(0,340px);justify-content:center}header{padding-block:12px}}
 </style></head><body>
-<header><a class="logo" href="../">Fountain Studio</a><a class="btn" href="../#ask">Оставить заявку</a></header>
+<header><a class="btn back" href="../">← На главную</a><a class="logo" href="../">Fountain Studio</a><a class="btn" href="../#ask">Оставить заявку</a></header>
 <main><div class="head"><h1>Видео</h1><p>Шоу поставлены в Fountain Studio и сняты прямо в программе: так видно будущий показ до того, как включат насосы. Это изображение из программы, а не съёмка настоящего фонтана.</p></div>
 <figure class="wide"><video controls playsinline preload="none" poster="prud-mozart.jpg" src="prud-mozart.mp4" aria-label="Пруд в парке"></video><figcaption><h2>Пруд в парке</h2><p>Моцарт, Рондо</p></figcaption></figure>
 <figure class="wide"><video controls playsinline preload="none" poster="krug-vivaldi.jpg" src="krug-vivaldi.mp4" aria-label="Большой круглый фонтан"></video><figcaption><h2>Большой круглый фонтан</h2><p>Вивальди, «Лето»</p></figcaption></figure>
